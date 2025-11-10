@@ -3,8 +3,9 @@ import "./App.css";
 function App() {
   return (
     <>
+   
       <header className="flex justify-around items-center">
-        <main>
+        
           <div className="flex justify-between items-center gap-2">
             <img src="" alt="Logo" />
             <span>Car Rental</span>
@@ -19,15 +20,19 @@ function App() {
           </ul>
 
           <div className="flex justify-between items-center gap-2">
-            <img src="" alt="Logo contact" />
+            <img src="" alt="Icône contact" />
 
             <div className="flex flex-col justify-start items-center">
               <span>Need help?</span>
               <span>+243 888-3547</span>
             </div>
           </div>
-        </main>
+        
       </header>
+      
+      <main> 
+
+      </main>
     </>
   );
 }
